@@ -1,0 +1,16 @@
+{
+  "name": "exam-helper-qti",
+  "productName": "Exam Helper QTI",
+  "version": "1.0.0",
+  "description": "Exam Helper QTI conversion tool",
+  "scripts": {
+    "start": "servor public --reload --browse"
+  },
+  "dependencies": {
+    "firebase": "^12.12.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "servor": "^4.0.0"
+  }
+}
